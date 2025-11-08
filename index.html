@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main">
+    <h1>My Task Planner</h1>
+
+    <div class="task-input">
+      <input type="text" id="taskName" placeholder="Enter your task..." required>
+      <input type="datetime-local" id="taskTime" required>
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <div class="task-section">
+      <h2>Pending Tasks</h2>
+      <ul id="pendingList"></ul>
+
+      <h2>Completed Tasks</h2>
+      <ul id="completedList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
